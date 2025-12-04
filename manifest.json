@@ -1,0 +1,22 @@
+{
+  "name": "MathWhiz AI",
+  "short_name": "MathWhiz",
+  "description": "AI 私人理科家教 - 智能搜题与作业批改",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/4712/4712009.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/4712/4712009.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MathWhiz AI",
+  "description": "An interactive AI math tutor that explains problems step-by-step with dynamic visualizations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
